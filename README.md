@@ -1,0 +1,25 @@
+# Lei Complementar nº 101, de 2000 — Áudio completo
+
+Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal — estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal) — texto compilado, em áudio, em português, lida do início ao fim.
+
+**Ouça online:** https://sosmaringa.github.io/LC-101-2000-Responsabilidade-Fiscal/
+
+## O áudio
+
+- Leitura completa da lei, do art. 1º ao art. 75, incluindo os artigos com sufixo de letra.
+- Duração total: 2h04m22s (15.002 palavras).
+- Em 2 partes para ouvir online ou baixar em MP3.
+- Texto oficial: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
+- Os 16 itens vetados são anunciados como "Vetado". Não há artigos revogados no texto compilado; redações antigas já alteradas (riscadas no Planalto) não foram lidas.
+
+## Partes
+
+- **Parte 1 de 2** (1h02m) — do Artigo um. ao Artigo trinta e dois.. Arquivo: `lc-101-parte-1-de-2.mp3`.
+- **Parte 2 de 2** (1h02m) — do Artigo trinta e dois. ao Artigo setenta e cinco. (final). Arquivo: `lc-101-parte-2-de-2.mp3`.
+
+## Arquivos
+
+- `lc-101-parte-1-de-2.mp3` — parte 1 do áudio (MP3, 32 kbps, mono).
+- `lc-101-parte-2-de-2.mp3` — parte 2 do áudio (MP3, 32 kbps, mono).
+- `index.html` — página com o player do áudio.
+- `lc-101-completa.txt` — o texto limpo usado para gerar o áudio.
