@@ -1,5 +1,6 @@
 # Lei Complementar nº 101, de 2000 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
 Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal — estabelece normas de finanças públicas voltadas para a responsabilidade na gestão fiscal) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/LC-101-2000-Responsabilidade-Fiscal/
